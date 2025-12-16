@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+models/
+*.pkl
+*.log
+venv/
+mp_variety_prices_history.csv

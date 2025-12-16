@@ -1,0 +1,500 @@
+State,District,Market,Commodity,Variety,Grade,Arrival_Date,Min_Price,Max_Price,Modal_Price,Commodity_Code,_key
+Madhya Pradesh,Badwani,Anjad,Soyabean,Other,FAQ,01/01/2023,4460.0,5400.0,5400.0,13,01/01/2023AnjadSoyabean
+Madhya Pradesh,Jhabua,Petlawad,Soyabean,Soyabeen,FAQ,01/01/2023,5590.0,5590.0,5590.0,13,01/01/2023PetlawadSoyabean
+Madhya Pradesh,Khandwa,Pandhana,Soyabean,Other,FAQ,01/01/2023,5200.0,5200.0,5200.0,13,01/01/2023PandhanaSoyabean
+Madhya Pradesh,Khargone,Karhi,Soyabean,Other,FAQ,01/01/2023,5600.0,5600.0,5600.0,13,01/01/2023KarhiSoyabean
+Madhya Pradesh,Alirajpur,Alirajpur,Soyabean,Other,FAQ,01/01/2023,5000.0,6000.0,5500.0,13,01/01/2023AlirajpurSoyabean
+Madhya Pradesh,Ratlam,Taal,Soyabean,Soyabeen,FAQ,01/01/2023,5500.0,5500.0,5500.0,13,01/01/2023TaalSoyabean
+Madhya Pradesh,Shajapur,Kalapipal,Soyabean,Yellow,FAQ,01/01/2023,2850.0,5605.0,5470.0,13,01/01/2023KalapipalSoyabean
+Madhya Pradesh,Ratlam,A lot,Soyabean,Yellow,FAQ,01/01/2023,5151.0,5628.0,5530.0,13,01/01/2023A lotSoyabean
+Madhya Pradesh,Neemuch,Neemuch,Soyabean,Yellow,FAQ,01/01/2023,3400.0,5680.0,5000.0,13,01/01/2023NeemuchSoyabean
+Madhya Pradesh,Neemuch,Manasa,Ajwan,Other,FAQ,01/01/2023,100.0,100.0,100.0,137,01/01/2023ManasaAjwan
+Madhya Pradesh,Khargone,Khargone,Cabbage,Cabbage,FAQ,01/01/2023,800.0,2500.0,1500.0,154,01/01/2023KhargoneCabbage
+Madhya Pradesh,Dhar,Kukshi,Cabbage,Cabbage,FAQ,01/01/2023,600.0,1500.0,900.0,154,01/01/2023KukshiCabbage
+Madhya Pradesh,Khargone,Badwaha,Cotton,Other,FAQ,01/01/2023,7100.0,8000.0,8000.0,15,01/01/2023BadwahaCotton
+Madhya Pradesh,Badwani,Anjad,Cotton,Other,FAQ,01/01/2023,4500.0,4500.0,4500.0,15,01/01/2023AnjadCotton
+Madhya Pradesh,Dhar,Gandhwani,Cotton,Other,FAQ,01/01/2023,7200.0,7200.0,7200.0,15,01/01/2023GandhwaniCotton
+Madhya Pradesh,Bhopal,Bhopal(F&V),Cucumbar(Kheera),Other,FAQ,01/01/2023,1000.0,2000.0,1400.0,159,01/01/2023Bhopal(F&V)Cucumbar(Kheera)
+Madhya Pradesh,Harda,Timarni,Raddish,Raddish,FAQ,01/01/2023,300.0,500.0,400.0,161,01/01/2023TimarniRaddish
+Madhya Pradesh,Jhabua,Thandla,Raddish,Other,FAQ,01/01/2023,500.0,600.0,500.0,161,01/01/2023ThandlaRaddish
+Madhya Pradesh,Khandwa,Khandwa(F&V),Raddish,Other,FAQ,01/01/2023,600.0,800.0,700.0,161,01/01/2023Khandwa(F&V)Raddish
+Madhya Pradesh,Ujjain,Ujjain(F&V),Capsicum,Capsicum,FAQ,01/01/2023,1425.0,2400.0,1964.0,164,01/01/2023Ujjain(F&V)Capsicum
+Madhya Pradesh,Harda,Sirali,Capsicum,Capsicum,FAQ,01/01/2023,2000.0,2000.0,2000.0,164,01/01/2023SiraliCapsicum
+Madhya Pradesh,Harda,Timarni,Capsicum,Capsicum,FAQ,01/01/2023,1000.0,1000.0,1000.0,164,01/01/2023TimarniCapsicum
+Madhya Pradesh,Badwani,Badwani,Soanf,Other,FAQ,01/01/2023,6000.0,15000.0,11000.0,135,01/01/2023BadwaniSoanf
+Madhya Pradesh,Shajapur,Nalkehda,Mustard,Other,FAQ,01/01/2023,5100.0,5700.0,5300.0,12,01/01/2023NalkehdaMustard
+Madhya Pradesh,Harda,Timarni,Bottle gourd,Bottle Gourd,FAQ,01/01/2023,500.0,500.0,500.0,82,01/01/2023TimarniBottle gourd
+Madhya Pradesh,Indore,Mhow,Bottle gourd,Bottle Gourd,FAQ,01/01/2023,2400.0,3600.0,2600.0,82,01/01/2023MhowBottle gourd
+Madhya Pradesh,Khargone,Khargone,Pumpkin,Other,FAQ,01/01/2023,500.0,1000.0,800.0,84,01/01/2023KhargonePumpkin
+Madhya Pradesh,Jhabua,Thandla,Apple,Apple,Large,01/01/2023,4000.0,5000.0,4500.0,17,01/01/2023ThandlaApple
+Madhya Pradesh,Badwani,Badwani,Tomato,Tomato,FAQ,01/01/2023,700.0,700.0,700.0,78,01/01/2023BadwaniTomato
+Madhya Pradesh,Dhar,Manawar,Tomato,Deshi,FAQ,01/01/2023,1100.0,1300.0,1200.0,78,01/01/2023ManawarTomato
+Madhya Pradesh,Dewas,Haatpipliya,Tomato,Tomato,FAQ,01/01/2023,600.0,1000.0,800.0,78,01/01/2023HaatpipliyaTomato
+Madhya Pradesh,Khargone,Badwaha,Bitter gourd,Other,FAQ,01/01/2023,1900.0,2100.0,2000.0,81,01/01/2023BadwahaBitter gourd
+Madhya Pradesh,Badwani,Badwani,Green Peas,Green Peas,FAQ,01/01/2023,1250.0,1250.0,1250.0,50,01/01/2023BadwaniGreen Peas
+Madhya Pradesh,Indore,Sanwer,Tomato,Other,FAQ,01/01/2023,1000.0,1300.0,1150.0,78,01/01/2023SanwerTomato
+Madhya Pradesh,Khandwa,Khandwa(F&V),Tomato,Other,FAQ,01/01/2023,400.0,900.0,700.0,78,01/01/2023Khandwa(F&V)Tomato
+Madhya Pradesh,Khandwa,Pandhana(F&V),Tomato,Deshi,FAQ,01/01/2023,700.0,800.0,750.0,78,01/01/2023Pandhana(F&V)Tomato
+Madhya Pradesh,Rewa,Hanumana,Lak(Teora),Lak (Whole),FAQ,01/01/2023,3300.0,3300.0,3300.0,96,01/01/2023HanumanaLak(Teora)
+Madhya Pradesh,Badwani,Badwani,Beans,Beans (Whole),FAQ,01/01/2023,1200.0,1200.0,1200.0,94,01/01/2023BadwaniBeans
+Madhya Pradesh,Indore,Sanwer,Green Chilli,Other,FAQ,01/01/2023,1300.0,1850.0,1575.0,87,01/01/2023SanwerGreen Chilli
+Madhya Pradesh,Jhabua,Petlawad,Green Chilli,Green Chilly,FAQ,01/01/2023,1200.0,1500.0,1339.0,87,01/01/2023PetlawadGreen Chilli
+Madhya Pradesh,Khandwa,Khandwa(F&V),Green Chilli,Other,FAQ,01/01/2023,800.0,2700.0,1700.0,87,01/01/2023Khandwa(F&V)Green Chilli
+Madhya Pradesh,Khargone,Badwaha,Green Chilli,Green Chilly,FAQ,01/01/2023,2100.0,3200.0,2200.0,87,01/01/2023BadwahaGreen Chilli
+Madhya Pradesh,Khargone,Khargone,Green Chilli,Green Chilly,FAQ,01/01/2023,1000.0,2500.0,1500.0,87,01/01/2023KhargoneGreen Chilli
+Madhya Pradesh,Alirajpur,Alirajpur,Groundnut,Local,FAQ,01/01/2023,4000.0,4500.0,4500.0,10,01/01/2023AlirajpurGroundnut
+Madhya Pradesh,Khargone,Badwaha,Leafy Vegetable,Leafy Vegetables,FAQ,01/01/2023,900.0,1200.0,1000.0,171,01/01/2023BadwahaLeafy Vegetable
+Madhya Pradesh,Rajgarh,Sarangpur,Bhindi(Ladies Finger),Bhindi,FAQ,01/01/2023,500.0,1200.0,900.0,85,01/01/2023SarangpurBhindi(Ladies Finger)
+Madhya Pradesh,Indore,Mhow,Bhindi(Ladies Finger),Bhindi,FAQ,01/01/2023,1400.0,2500.0,2000.0,85,01/01/2023MhowBhindi(Ladies Finger)
+Madhya Pradesh,Dhar,Kukshi,Bhindi(Ladies Finger),Bhindi,FAQ,01/01/2023,700.0,1800.0,1200.0,85,01/01/2023KukshiBhindi(Ladies Finger)
+Madhya Pradesh,Indore,Gautampura,Wheat,147 Average,FAQ,01/01/2023,2250.0,2425.0,2250.0,1,01/01/2023GautampuraWheat
+Madhya Pradesh,Khargone,Kasrawad,Wheat,Local,FAQ,01/01/2023,2600.0,2600.0,2600.0,1,01/01/2023KasrawadWheat
+Madhya Pradesh,Ashoknagar,Ashoknagar,Wheat,Sharbati,FAQ,01/01/2023,0.0,0.0,2015.0,1,01/01/2023AshoknagarWheat
+Madhya Pradesh,Dhar,Kukshi,Wheat,Other,FAQ,01/01/2023,2600.0,2600.0,2600.0,1,01/01/2023KukshiWheat
+Madhya Pradesh,Mandla,Bichhiya,Kodo Millet(Varagu),Other,FAQ,01/01/2023,2400.0,2450.0,2425.0,117,01/01/2023BichhiyaKodo Millet(Varagu)
+Madhya Pradesh,Narsinghpur,Kareli,Gur(Jaggery),Red,FAQ,01/01/2023,2580.0,2590.0,2590.0,74,01/01/2023KareliGur(Jaggery)
+Madhya Pradesh,Shajapur,Kalapipal,Bengal Gram(Gram)(Whole),Kabul ,FAQ,01/01/2023,3895.0,6740.0,4800.0,6,01/01/2023KalapipalBengal Gram(Gram)(Whole)
+Madhya Pradesh,Ujjain,Nagda,Bengal Gram(Gram)(Whole),Other,FAQ,01/01/2023,4801.0,4801.0,4801.0,6,01/01/2023NagdaBengal Gram(Gram)(Whole)
+Madhya Pradesh,Harda,Timarni,Methi(Leaves),Methi,FAQ,01/01/2023,700.0,700.0,700.0,46,01/01/2023TimarniMethi(Leaves)
+Madhya Pradesh,Indore,Sanwer,Coriander(Leaves),Coriander,FAQ,01/01/2023,850.0,1500.0,1100.0,43,01/01/2023SanwerCoriander(Leaves)
+Madhya Pradesh,Jhabua,Petlawad,Coriander(Leaves),Coriander,FAQ,01/01/2023,1000.0,1000.0,1000.0,43,01/01/2023PetlawadCoriander(Leaves)
+Madhya Pradesh,Khargone,Bhikangaon,Maize,Other,FAQ,01/01/2023,2000.0,2154.0,2100.0,4,01/01/2023BhikangaonMaize
+Madhya Pradesh,Seoni,Lakhnadon,Maize,Other,FAQ,01/01/2023,1825.0,1825.0,1825.0,4,01/01/2023LakhnadonMaize
+Madhya Pradesh,Ratlam,Ratlam,Wheat,Lok-1,FAQ,01/01/2023,2510.0,2800.0,2620.0,1,01/01/2023RatlamWheat
+Madhya Pradesh,Ratlam,Sailana,Wheat,Other,FAQ,01/01/2023,2400.0,2400.0,2400.0,1,01/01/2023SailanaWheat
+Madhya Pradesh,Panna,Panna,Wheat,Other,FAQ,01/01/2023,2460.0,2485.0,2471.0,1,01/01/2023PannaWheat
+Madhya Pradesh,Sagar,Bamora,Wheat,Other,FAQ,01/01/2023,2680.0,2680.0,2680.0,1,01/01/2023BamoraWheat
+Madhya Pradesh,Satna,Amarpatan,Wheat,Other,FAQ,01/01/2023,2460.0,2460.0,2460.0,1,01/01/2023AmarpatanWheat
+Madhya Pradesh,Shajapur,Kalapipal,Wheat,Lokwan,FAQ,01/01/2023,1900.0,2235.0,2060.0,1,01/01/2023KalapipalWheat
+Madhya Pradesh,Shajapur,Kalapipal,Wheat,MP Sharbati,FAQ,01/01/2023,2545.0,3150.0,2920.0,1,01/01/2023KalapipalWheat
+Madhya Pradesh,Dewas,Haatpipliya,Onion,Onion,FAQ,01/01/2023,800.0,1000.0,900.0,23,01/01/2023HaatpipliyaOnion
+Madhya Pradesh,Khargone,Khargone,Onion,1st Sort,FAQ,01/01/2023,800.0,1500.0,1000.0,23,01/01/2023KhargoneOnion
+Madhya Pradesh,Anupur,Anuppur,Millets,Millets,FAQ,01/01/2023,3800.0,3800.0,3800.0,237,01/01/2023AnuppurMillets
+Madhya Pradesh,Ujjain,Ujjain,Wheat,Other,FAQ,01/01/2023,2458.0,2511.0,2481.0,1,01/01/2023UjjainWheat
+Madhya Pradesh,Shivpuri,Rannod,Wheat,147 Average,FAQ,01/01/2023,1850.0,2010.0,1950.0,1,01/01/2023RannodWheat
+Madhya Pradesh,Sidhi,Sidhi,Wheat,Other,FAQ,01/01/2023,2015.0,2015.0,2015.0,1,01/01/2023SidhiWheat
+Madhya Pradesh,Tikamgarh,Khargapur,Wheat,Mill Quality,FAQ,01/01/2023,2500.0,2522.0,2500.0,1,01/01/2023KhargapurWheat
+Madhya Pradesh,Tikamgarh,Niwadi,Wheat,Lokwan,FAQ,01/01/2023,2570.0,2580.0,2575.0,1,01/01/2023NiwadiWheat
+Madhya Pradesh,Sheopur,Vijaypur,Wheat,Other,FAQ,01/01/2023,2400.0,2530.0,2500.0,1,01/01/2023VijaypurWheat
+Madhya Pradesh,Khandwa,Khandwa(F&V),Sponge gourd,Other,FAQ,01/01/2023,1200.0,3500.0,2500.0,311,01/01/2023Khandwa(F&V)Sponge gourd
+Madhya Pradesh,Morena,Morena(F&V),Guava,Guava,Medium,01/01/2023,600.0,600.0,600.0,185,01/01/2023Morena(F&V)Guava
+Madhya Pradesh,Shajapur,Shajapur(F&V),Onion,Other,FAQ,01/01/2023,250.0,1650.0,800.0,23,01/01/2023Shajapur(F&V)Onion
+Madhya Pradesh,Harda,Sirali,Brinjal,Brinjal,FAQ,01/01/2023,2000.0,2000.0,2000.0,35,01/01/2023SiraliBrinjal
+Madhya Pradesh,Indore,Sanwer,Brinjal,Other,FAQ,01/01/2023,650.0,875.0,775.0,35,01/01/2023SanwerBrinjal
+Madhya Pradesh,Dhar,Manawar,Brinjal,Arkasheela Mattigulla,FAQ,01/01/2023,900.0,1100.0,1000.0,35,01/01/2023ManawarBrinjal
+Madhya Pradesh,Dhar,Dhar(F&V),Yam (Ratalu),Other,FAQ,01/01/2023,1800.0,1890.0,1850.0,297,01/01/2023Dhar(F&V)Yam (Ratalu)
+Madhya Pradesh,Ratlam,Ratlam(F&V),Garlic,Desi,FAQ,01/01/2023,330.0,3800.0,1200.0,25,01/01/2023Ratlam(F&V)Garlic
+Madhya Pradesh,Mandsaur,Garoth,Garlic,Average,FAQ,01/01/2023,1000.0,1000.0,1000.0,25,01/01/2023GarothGarlic
+Madhya Pradesh,Tikamgarh,Prithvipur,Mahua,Mahua,FAQ,01/01/2023,1620.0,1770.0,1770.0,335,01/01/2023PrithvipurMahua
+Madhya Pradesh,Dhar,Kukshi,Garlic,Garlic,FAQ,01/01/2023,500.0,1600.0,1000.0,25,01/01/2023KukshiGarlic
+Madhya Pradesh,Indore,Sanwer,Garlic,Other,FAQ,01/01/2023,550.0,850.0,650.0,25,01/01/2023SanwerGarlic
+Madhya Pradesh,Dhar,Kukshi,Potato,Potato,FAQ,01/01/2023,600.0,1700.0,1100.0,24,01/01/2023KukshiPotato
+Madhya Pradesh,Dhar,Manawar,Potato,Other,FAQ,01/01/2023,955.0,1155.0,1055.0,24,01/01/2023ManawarPotato
+Madhya Pradesh,Morena,Porsa(F&V),Potato,Potato,FAQ,01/01/2023,700.0,700.0,700.0,24,01/01/2023Porsa(F&V)Potato
+Madhya Pradesh,Jabalpur,Jabalpur(F&V),Potato,Desi,FAQ,01/01/2023,1100.0,1500.0,1300.0,24,01/01/2023Jabalpur(F&V)Potato
+Madhya Pradesh,Guna,Kumbhraj,Corriander seed,Other,FAQ,01/01/2023,6000.0,8000.0,7000.0,108,01/01/2023KumbhrajCorriander seed
+Madhya Pradesh,Harda,Timarni,Spinach,Spinach,FAQ,01/01/2023,500.0,800.0,650.0,342,01/01/2023TimarniSpinach
+Madhya Pradesh,Shivpuri,Karera,Groundnut,Other,FAQ,01/01/2023,5790.0,6200.0,6100.0,10,01/01/2023KareraGroundnut
+Madhya Pradesh,Bhopal,Bhopal(F&V),Round gourd,Other,FAQ,01/01/2023,400.0,1000.0,700.0,306,01/01/2023Bhopal(F&V)Round gourd
+Madhya Pradesh,Sagar,Sagar(F&V),Cauliflower,Other,FAQ,01/01/2023,300.0,500.0,400.0,34,01/01/2023Sagar(F&V)Cauliflower
+Madhya Pradesh,Dhar,Kukshi,Cauliflower,African Sarson,FAQ,01/01/2023,400.0,1800.0,1000.0,34,01/01/2023KukshiCauliflower
+Madhya Pradesh,Dewas,Dewas(F&V),Cauliflower,Other,FAQ,01/01/2023,200.0,600.0,300.0,34,01/01/2023Dewas(F&V)Cauliflower
+Madhya Pradesh,Badwani,Badwani,Cauliflower,Cauliflower,FAQ,01/01/2023,800.0,800.0,800.0,34,01/01/2023BadwaniCauliflower
+Madhya Pradesh,Indore,Mhow,Cauliflower,African Sarson,FAQ,01/01/2023,1600.0,2600.0,2200.0,34,01/01/2023MhowCauliflower
+Madhya Pradesh,Jhabua,Petlawad,Cauliflower,Cauliflower,FAQ,01/01/2023,500.0,1000.0,749.0,34,01/01/2023PetlawadCauliflower
+Madhya Pradesh,Ujjain,Ujjain(F&V),Ginger(Green),Green Ginger,FAQ,01/01/2023,2075.0,3025.0,2564.0,103,01/01/2023Ujjain(F&V)Ginger(Green)
+Madhya Pradesh,Khargone,Badwaha,Ginger(Green),Green Ginger,FAQ,01/01/2023,2700.0,4500.0,2800.0,103,01/01/2023BadwahaGinger(Green)
+Madhya Pradesh,Khandwa,Harsood,Soyabean,Yellow,FAQ,01/01/2023,4200.0,5463.0,5260.0,13,01/01/2023HarsoodSoyabean
+Madhya Pradesh,Dhar,Dhar(F&V),Apple,Other,Medium,01/01/2023,4300.0,4500.0,4400.0,17,01/01/2023Dhar(F&V)Apple
+Madhya Pradesh,Shajapur,Berachha,Soyabean,Yellow,FAQ,01/01/2023,5600.0,5600.0,5600.0,13,01/01/2023BerachhaSoyabean
+Madhya Pradesh,Badwani,Badwani,Carrot,Carrot,FAQ,01/01/2023,1200.0,1200.0,1200.0,153,01/01/2023BadwaniCarrot
+Madhya Pradesh,Dhar,Dhar(F&V),Carrot,Carrot,FAQ,01/01/2023,1651.0,1750.0,1740.0,153,01/01/2023Dhar(F&V)Carrot
+Madhya Pradesh,Harda,Timarni,Carrot,Carrot,FAQ,01/01/2023,1000.0,1000.0,1000.0,153,01/01/2023TimarniCarrot
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Capsicum,Capsicum,FAQ,01/01/2023,1700.0,1900.0,1800.0,164,01/01/2023Chhindwara(F&V)Capsicum
+Madhya Pradesh,Jhabua,Petlawad,Raddish,Raddish,FAQ,01/01/2023,900.0,900.0,900.0,161,01/01/2023PetlawadRaddish
+Madhya Pradesh,Dhar,Manawar,Cabbage,Cabbage,FAQ,01/01/2023,1133.0,1333.0,1233.0,154,01/01/2023ManawarCabbage
+Madhya Pradesh,Chhatarpur,Harpalpur,Groundnut,Balli/Habbu,FAQ,01/01/2023,4700.0,5300.0,5000.0,10,01/01/2023HarpalpurGroundnut
+Madhya Pradesh,Khandwa,Khandwa(F&V),Cucumbar(Kheera),Cucumbar,FAQ,01/01/2023,300.0,1200.0,800.0,159,01/01/2023Khandwa(F&V)Cucumbar(Kheera)
+Madhya Pradesh,Khandwa,Khandwa(F&V),Cabbage,Cabbage,FAQ,01/01/2023,600.0,1000.0,700.0,154,01/01/2023Khandwa(F&V)Cabbage
+Madhya Pradesh,Dewas,Sonkatch,Wheat,Other,FAQ,01/01/2023,2600.0,2910.0,2700.0,1,01/01/2023SonkatchWheat
+Madhya Pradesh,Datia,Datia,Wheat,Other,FAQ,01/01/2023,2015.0,2015.0,2015.0,1,01/01/2023DatiaWheat
+Madhya Pradesh,Guna,Maksudangarh,Wheat,Other,FAQ,01/01/2023,2600.0,2600.0,2600.0,1,01/01/2023MaksudangarhWheat
+Madhya Pradesh,Burhanpur,Burhanpur(F&V),Banana,Khandesh,Medium,01/01/2023,801.0,1067.0,900.0,19,01/01/2023Burhanpur(F&V)Banana
+Madhya Pradesh,Jhabua,Jhabua,Cotton,Desi,FAQ,01/01/2023,6280.0,7775.0,7028.0,15,01/01/2023JhabuaCotton
+Madhya Pradesh,Jhabua,Petlawad,Cotton,Cotton (Unginned),FAQ,01/01/2023,6200.0,6800.0,6739.0,15,01/01/2023PetlawadCotton
+Madhya Pradesh,Khandwa,Khandwa,Wheat,Lok-1,FAQ,01/01/2023,2526.0,2770.0,2651.0,1,01/01/2023KhandwaWheat
+Madhya Pradesh,Shajapur,Shajapur,Wheat,Other,FAQ,01/01/2023,2250.0,2505.0,2400.0,1,01/01/2023ShajapurWheat
+Madhya Pradesh,Tikamgarh,Palera,Wheat,Mill Quality,FAQ,01/01/2023,2430.0,2510.0,2470.0,1,01/01/2023PaleraWheat
+Madhya Pradesh,Shajapur,Agar,Wheat,Other,FAQ,01/01/2023,2100.0,2100.0,2100.0,1,01/01/2023AgarWheat
+Madhya Pradesh,Ratlam,Ratlam(F&V),Onion,Other,FAQ,01/01/2023,280.0,1500.0,880.0,23,01/01/2023Ratlam(F&V)Onion
+Madhya Pradesh,Khandwa,Khandwa(F&V),Onion,Onion,FAQ,01/01/2023,500.0,1400.0,800.0,23,01/01/2023Khandwa(F&V)Onion
+Madhya Pradesh,Khargone,Badwaha,Onion,Other,FAQ,01/01/2023,900.0,1100.0,1000.0,23,01/01/2023BadwahaOnion
+Madhya Pradesh,Bhopal,Bhopal(F&V),Pineapple,Other,Medium,01/01/2023,1000.0,1500.0,1200.0,21,01/01/2023Bhopal(F&V)Pineapple
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Coriander(Leaves),Coriander,FAQ,01/01/2023,400.0,400.0,400.0,43,01/01/2023Chhindwara(F&V)Coriander(Leaves)
+Madhya Pradesh,Harda,Timarni,Coriander(Leaves),Coriander,FAQ,01/01/2023,1000.0,1000.0,1000.0,43,01/01/2023TimarniCoriander(Leaves)
+Madhya Pradesh,Jhabua,Thandla,Coriander(Leaves),Other,FAQ,01/01/2023,600.0,800.0,700.0,43,01/01/2023ThandlaCoriander(Leaves)
+Madhya Pradesh,Khargone,Badwaha,Field Pea,Field Pea,FAQ,01/01/2023,1000.0,1600.0,1152.0,64,01/01/2023BadwahaField Pea
+Madhya Pradesh,Dhar,Manawar,Bottle gourd,Bottle Gourd,FAQ,01/01/2023,800.0,1000.0,900.0,82,01/01/2023ManawarBottle gourd
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Onion,Red,FAQ,01/01/2023,900.0,1200.0,1000.0,23,01/01/2023Chhindwara(F&V)Onion
+Madhya Pradesh,Jabalpur,Jabalpur(F&V),Onion,Local,FAQ,01/01/2023,900.0,1300.0,1100.0,23,01/01/2023Jabalpur(F&V)Onion
+Madhya Pradesh,Neemuch,Neemuch,Wheat,147 Average,FAQ,01/01/2023,2400.0,2890.0,2710.0,1,01/01/2023NeemuchWheat
+Madhya Pradesh,Jhabua,Jhabua,Wheat,Local,FAQ,01/01/2023,2100.0,2200.0,2150.0,1,01/01/2023JhabuaWheat
+Madhya Pradesh,Sagar,Malthone,Wheat,Dara Mill Quality,FAQ,01/01/2023,2250.0,2350.0,2300.0,1,01/01/2023MalthoneWheat
+Madhya Pradesh,Rajgarh,Sarangpur,Bottle gourd,Bottle Gourd,FAQ,01/01/2023,400.0,1000.0,700.0,82,01/01/2023SarangpurBottle gourd
+Madhya Pradesh,Khandwa,Khandwa(F&V),Bitter gourd,Bitter Gourd,FAQ,01/01/2023,1000.0,2500.0,1500.0,81,01/01/2023Khandwa(F&V)Bitter gourd
+Madhya Pradesh,Khargone,Khargone,Bitter gourd,Bitter Gourd,FAQ,01/01/2023,1000.0,3000.0,1500.0,81,01/01/2023KhargoneBitter gourd
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Brinjal,Brinjal,FAQ,01/01/2023,300.0,500.0,400.0,35,01/01/2023Chhindwara(F&V)Brinjal
+Madhya Pradesh,Dewas,Dewas(F&V),Brinjal,Other,FAQ,01/01/2023,200.0,400.0,300.0,35,01/01/2023Dewas(F&V)Brinjal
+Madhya Pradesh,Ratlam,Jaora,Garlic,Desi,FAQ,01/01/2023,2000.0,2000.0,2000.0,25,01/01/2023JaoraGarlic
+Madhya Pradesh,Mandla,Mandla,Rajgir,Other,FAQ,01/01/2023,7000.0,7000.0,7000.0,248,01/01/2023MandlaRajgir
+Madhya Pradesh,Morena,Sabalgarh,Bajra(Pearl Millet/Cumbu),Deshi,FAQ,01/01/2023,2022.0,2026.0,2025.0,28,01/01/2023SabalgarhBajra(Pearl Millet/Cumbu)
+Madhya Pradesh,Khandwa,Khandwa(F&V),Potato,Potato,FAQ,01/01/2023,700.0,2000.0,1200.0,24,01/01/2023Khandwa(F&V)Potato
+Madhya Pradesh,Indore,Mhow,Potato,Other,FAQ,01/01/2023,800.0,2000.0,1700.0,24,01/01/2023MhowPotato
+Madhya Pradesh,Dewas,Dewas(F&V),Garlic,Other,FAQ,01/01/2023,200.0,500.0,300.0,25,01/01/2023Dewas(F&V)Garlic
+Madhya Pradesh,Mandla,Bichhiya,Paddy(Dhan)(Common),Common,FAQ,01/01/2023,1600.0,2040.0,1650.0,2,01/01/2023BichhiyaPaddy(Dhan)(Common)
+Madhya Pradesh,Rewa,Chaakghat,Paddy(Dhan)(Common),Other,FAQ,01/01/2023,2050.0,2500.0,2300.0,2,01/01/2023ChaakghatPaddy(Dhan)(Common)
+Madhya Pradesh,Bhopal,Bhopal(F&V),Lemon,Other,FAQ,01/01/2023,2000.0,4000.0,2800.0,310,01/01/2023Bhopal(F&V)Lemon
+Madhya Pradesh,Sagar,Sagar(F&V),Potato,Other,FAQ,01/01/2023,600.0,800.0,700.0,24,01/01/2023Sagar(F&V)Potato
+Madhya Pradesh,Khargone,Khargone,Spinach,Other,FAQ,01/01/2023,500.0,800.0,600.0,342,01/01/2023KhargoneSpinach
+Madhya Pradesh,Dhar,Kukshi,Spinach,Other,FAQ,01/01/2023,400.0,1200.0,800.0,342,01/01/2023KukshiSpinach
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),French Beans (Frasbean),French Beans (Frasbean),FAQ,01/01/2023,900.0,1000.0,950.0,298,01/01/2023Chhindwara(F&V)French Beans (Frasbean)
+Madhya Pradesh,Ujjain,Ujjain(F&V),French Beans (Frasbean),French Beans (Frasbean),FAQ,01/01/2023,600.0,1225.0,958.0,298,01/01/2023Ujjain(F&V)French Beans (Frasbean)
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Cauliflower,Cauliflower,FAQ,01/01/2023,300.0,500.0,400.0,34,01/01/2023Chhindwara(F&V)Cauliflower
+Madhya Pradesh,Dhar,Kukshi,Sponge gourd,Other,FAQ,01/01/2023,800.0,2700.0,1300.0,311,01/01/2023KukshiSponge gourd
+Madhya Pradesh,Khargone,Khargone,Brinjal,Arkasheela Mattigulla,FAQ,01/01/2023,800.0,2000.0,1000.0,35,01/01/2023KhargoneBrinjal
+Madhya Pradesh,Indore,Mhow,Brinjal,Arkasheela Mattigulla,FAQ,01/01/2023,800.0,2100.0,1500.0,35,01/01/2023MhowBrinjal
+Madhya Pradesh,Jhabua,Petlawad,Brinjal,Brinjal,FAQ,01/01/2023,500.0,1000.0,754.0,35,01/01/2023PetlawadBrinjal
+Madhya Pradesh,Dhar,Kukshi,Brinjal,Brinjal,FAQ,01/01/2023,400.0,1300.0,900.0,35,01/01/2023KukshiBrinjal
+Madhya Pradesh,Hoshangabad,Pipariya,Peas cod,Other,FAQ,01/01/2023,900.0,2500.0,1500.0,308,01/01/2023PipariyaPeas cod
+Madhya Pradesh,Jhabua,Petlawad,Bottle gourd,Bottle Gourd,FAQ,01/01/2023,600.0,1000.0,838.0,82,01/01/2023PetlawadBottle gourd
+Madhya Pradesh,Ujjain,Ujjain(F&V),Coriander(Leaves),Coriander,FAQ,01/01/2023,1030.0,2410.0,1819.0,43,01/01/2023Ujjain(F&V)Coriander(Leaves)
+Madhya Pradesh,Shajapur,Kalapipal,Lentil (Masur)(Whole),Masoor Gola,FAQ,01/01/2023,5830.0,6370.0,6015.0,63,01/01/2023KalapipalLentil (Masur)(Whole)
+Madhya Pradesh,Damoh,Javera,Maize,Yellow,FAQ,01/01/2023,2000.0,2000.0,2000.0,4,01/01/2023JaveraMaize
+Madhya Pradesh,Shajapur,Kalapipal,Bengal Gram(Gram)(Whole),Desi (F.A.Q. Split),FAQ,01/01/2023,3700.0,4465.0,4090.0,6,01/01/2023KalapipalBengal Gram(Gram)(Whole)
+Madhya Pradesh,Khandwa,Khandwa(F&V),Bhindi(Ladies Finger),Bhindi,FAQ,01/01/2023,1000.0,3000.0,1500.0,85,01/01/2023Khandwa(F&V)Bhindi(Ladies Finger)
+Madhya Pradesh,Khargone,Badwaha,Bhindi(Ladies Finger),Other,FAQ,01/01/2023,1150.0,2100.0,1200.0,85,01/01/2023BadwahaBhindi(Ladies Finger)
+Madhya Pradesh,Dewas,Dewas(F&V),Bhindi(Ladies Finger),Other,FAQ,01/01/2023,400.0,1300.0,500.0,85,01/01/2023Dewas(F&V)Bhindi(Ladies Finger)
+Madhya Pradesh,Khandwa,Harsood,Arhar (Tur/Red Gram)(Whole),Other,FAQ,01/01/2023,6011.0,6011.0,6011.0,49,01/01/2023HarsoodArhar (Tur/Red Gram)(Whole)
+Madhya Pradesh,Bhopal,Bhopal(F&V),Green Chilli,Other,FAQ,01/01/2023,800.0,3000.0,1300.0,87,01/01/2023Bhopal(F&V)Green Chilli
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Green Chilli,Green Chilly,FAQ,01/01/2023,2100.0,2300.0,2200.0,87,01/01/2023Chhindwara(F&V)Green Chilli
+Madhya Pradesh,Dewas,Haatpipliya,Green Chilli,Green Chilly,FAQ,01/01/2023,1600.0,2400.0,2000.0,87,01/01/2023HaatpipliyaGreen Chilli
+Madhya Pradesh,Dhar,Kukshi,Green Chilli,Green Chilly,FAQ,01/01/2023,1400.0,3000.0,2200.0,87,01/01/2023KukshiGreen Chilli
+Madhya Pradesh,Jhabua,Thandla,Green Chilli,Other,FAQ,01/01/2023,1900.0,2100.0,2000.0,87,01/01/2023ThandlaGreen Chilli
+Madhya Pradesh,Rajgarh,Sarangpur,Green Chilli,Green Chilly,FAQ,01/01/2023,600.0,1800.0,1300.0,87,01/01/2023SarangpurGreen Chilli
+Madhya Pradesh,Sagar,Sagar(F&V),Tomato,Deshi,FAQ,01/01/2023,300.0,500.0,400.0,78,01/01/2023Sagar(F&V)Tomato
+Madhya Pradesh,Khargone,Khargone,Tomato,Deshi,FAQ,01/01/2023,500.0,1000.0,800.0,78,01/01/2023KhargoneTomato
+Madhya Pradesh,Morena,Porsa(F&V),Tomato,Tomato,FAQ,01/01/2023,400.0,400.0,400.0,78,01/01/2023Porsa(F&V)Tomato
+Madhya Pradesh,Dhar,Kukshi,Tomato,Tomato,FAQ,01/01/2023,200.0,1400.0,800.0,78,01/01/2023KukshiTomato
+Madhya Pradesh,Seoni,Seoni,Maize,Yellow,FAQ,01/01/2023,2000.0,2123.0,2060.0,4,01/01/2023SeoniMaize
+Madhya Pradesh,Neemuch,Javad,Maize,Other,FAQ,01/01/2023,2005.0,2005.0,2005.0,4,01/01/2023JavadMaize
+Madhya Pradesh,Khargone,Segaon,Maize,Other,FAQ,01/01/2023,2000.0,2151.0,2100.0,4,01/01/2023SegaonMaize
+Madhya Pradesh,Indore,Sanwer,Methi(Leaves),Other,FAQ,01/01/2023,850.0,950.0,900.0,46,01/01/2023SanwerMethi(Leaves)
+Madhya Pradesh,Khargone,Khargone,Methi(Leaves),Methi,FAQ,01/01/2023,1000.0,2500.0,1500.0,46,01/01/2023KhargoneMethi(Leaves)
+Madhya Pradesh,Khargone,Bhikangaon,Green Gram (Moong)(Whole),Other,FAQ,01/01/2023,5201.0,5201.0,5201.0,9,01/01/2023BhikangaonGreen Gram (Moong)(Whole)
+Madhya Pradesh,Khargone,Khargone,Bhindi(Ladies Finger),Bhindi,FAQ,01/01/2023,500.0,800.0,600.0,85,01/01/2023KhargoneBhindi(Ladies Finger)
+Madhya Pradesh,Ujjain,Ujjain(F&V),Bhindi(Ladies Finger),Bhindi,FAQ,01/01/2023,710.0,1400.0,1016.0,85,01/01/2023Ujjain(F&V)Bhindi(Ladies Finger)
+Madhya Pradesh,Badwani,Sendhwa,Methi(Leaves),Methi,FAQ,01/01/2023,800.0,1400.0,1200.0,46,01/01/2023SendhwaMethi(Leaves)
+Madhya Pradesh,Jhabua,Thandla,Methi(Leaves),Methi,FAQ,01/01/2023,900.0,1100.0,1000.0,46,01/01/2023ThandlaMethi(Leaves)
+Madhya Pradesh,Raisen,Bareli,Paddy(Dhan)(Basmati),Basumathi,FAQ,01/01/2023,4300.0,5225.0,4762.0,414,01/01/2023BareliPaddy(Dhan)(Basmati)
+Madhya Pradesh,Bhopal,Bhopal(F&V),Papaya,Other,Medium,01/01/2023,1000.0,1500.0,1200.0,72,01/01/2023Bhopal(F&V)Papaya
+Madhya Pradesh,Jhabua,Thandla,Papaya,Papaya,Large,01/01/2023,900.0,1100.0,1000.0,72,01/01/2023ThandlaPapaya
+Madhya Pradesh,Harda,Timarni,Peas(Dry),Peas(Dry),FAQ,01/01/2023,1500.0,1800.0,1650.0,347,01/01/2023TimarniPeas(Dry)
+Madhya Pradesh,Ujjain,Ujjain(F&V),Cauliflower,Cauliflower,FAQ,01/01/2023,510.0,1200.0,824.0,34,01/01/2023Ujjain(F&V)Cauliflower
+Madhya Pradesh,Indore,Sanwer,Cauliflower,Other,FAQ,01/01/2023,650.0,850.0,750.0,34,01/01/2023SanwerCauliflower
+Madhya Pradesh,Alirajpur,Alirajpur(F&V),Tomato,Deshi,FAQ,01/01/2023,500.0,900.0,870.0,78,01/01/2023Alirajpur(F&V)Tomato
+Madhya Pradesh,Badwani,Badwani,Sponge gourd,Sponge gourd,FAQ,01/01/2023,1300.0,1300.0,1300.0,311,01/01/2023BadwaniSponge gourd
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Sponge gourd,Sponge gourd,FAQ,01/01/2023,900.0,900.0,900.0,311,01/01/2023Chhindwara(F&V)Sponge gourd
+Madhya Pradesh,Dewas,Haatpipliya,Peas Wet,Peas Wet,FAQ,01/01/2023,1200.0,1400.0,1300.0,174,01/01/2023HaatpipliyaPeas Wet
+Madhya Pradesh,Dhar,Manawar,Peas Wet,Peas Wet,FAQ,01/01/2023,2411.0,2611.0,2511.0,174,01/01/2023ManawarPeas Wet
+Madhya Pradesh,Khandwa,Khandwa(F&V),Peas Wet,Peas Wet,FAQ,01/01/2023,1000.0,4000.0,3000.0,174,01/01/2023Khandwa(F&V)Peas Wet
+Madhya Pradesh,Sagar,Sagar(F&V),Peas Wet,Other,FAQ,01/01/2023,1000.0,1200.0,1100.0,174,01/01/2023Sagar(F&V)Peas Wet
+Madhya Pradesh,Dewas,Khategaon,Wheat,Other,FAQ,01/01/2023,2000.0,2800.0,2500.0,1,01/01/2023KhategaonWheat
+Madhya Pradesh,Indore,Indore,Wheat,Lokwan,FAQ,01/01/2023,2380.0,2900.0,2490.0,1,01/01/2023IndoreWheat
+Madhya Pradesh,Anupur,Anuppur,Lentil (Masur)(Whole),Other,FAQ,01/01/2023,5600.0,5600.0,5600.0,63,01/01/2023AnuppurLentil (Masur)(Whole)
+Madhya Pradesh,Khandwa,Harsood,Wheat,Mill Quality,FAQ,01/01/2023,2450.0,2707.0,2661.0,1,01/01/2023HarsoodWheat
+Madhya Pradesh,Jabalpur,Jabalpur(F&V),Banana,Medium,Medium,01/01/2023,1400.0,1800.0,1600.0,19,01/01/2023Jabalpur(F&V)Banana
+Madhya Pradesh,Panna,Simariya,Wheat,147 Average,FAQ,01/01/2023,2490.0,2510.0,2500.0,1,01/01/2023SimariyaWheat
+Madhya Pradesh,Mandla,Bichhiya,Mustard,Other,FAQ,01/01/2023,5500.0,5500.0,5500.0,12,01/01/2023BichhiyaMustard
+Madhya Pradesh,Khandwa,Harsood,Maize,Yellow,FAQ,01/01/2023,2001.0,2052.0,2040.0,4,01/01/2023HarsoodMaize
+Madhya Pradesh,Neemuch,Neemuch,Maize,Yellow,FAQ,01/01/2023,1810.0,2601.0,2100.0,4,01/01/2023NeemuchMaize
+Madhya Pradesh,Guna,Aron,Maize,Other,FAQ,01/01/2023,2010.0,0.0,2010.0,4,01/01/2023AronMaize
+Madhya Pradesh,Anupur,Anuppur,Kodo Millet(Varagu),Other,FAQ,01/01/2023,2500.0,2500.0,2500.0,117,01/01/2023AnuppurKodo Millet(Varagu)
+Madhya Pradesh,Jhabua,Petlawad,Ginger(Green),Green Ginger,FAQ,01/01/2023,1000.0,2500.0,1656.0,103,01/01/2023PetlawadGinger(Green)
+Madhya Pradesh,Shajapur,Kalapipal,Mustard,Other,FAQ,01/01/2023,5410.0,5920.0,5760.0,12,01/01/2023KalapipalMustard
+Madhya Pradesh,Shivpuri,Magroni,Groundnut,Other,FAQ,01/01/2023,5200.0,6300.0,5980.0,10,01/01/2023MagroniGroundnut
+Madhya Pradesh,Sheopur,Sheopurbadod,Wheat,Other,FAQ,01/01/2023,2550.0,2550.0,2550.0,1,01/01/2023SheopurbadodWheat
+Madhya Pradesh,Shajapur,Momanbadodiya,Wheat,Other,FAQ,01/01/2023,2450.0,2450.0,2450.0,1,01/01/2023MomanbadodiyaWheat
+Madhya Pradesh,Khandwa,Khandwa(F&V),Capsicum,Capsicum,FAQ,01/01/2023,1000.0,2500.0,1600.0,164,01/01/2023Khandwa(F&V)Capsicum
+Madhya Pradesh,Bhopal,Berasia,Wheat,PISSI,FAQ,01/01/2023,2450.0,2740.0,2617.0,1,01/01/2023BerasiaWheat
+Madhya Pradesh,Bhopal,Bhopal(F&V),Peas cod,Other,FAQ,01/01/2023,800.0,1200.0,1000.0,308,01/01/2023Bhopal(F&V)Peas cod
+Madhya Pradesh,Dewas,Haatpipliya,Ginger(Dry),Vegitable-fresh,FAQ,01/01/2023,2000.0,3000.0,2500.0,27,01/01/2023HaatpipliyaGinger(Dry)
+Madhya Pradesh,Morena,Jora,Bajra(Pearl Millet/Cumbu),Deshi,FAQ,01/01/2023,1850.0,1850.0,1850.0,28,01/01/2023JoraBajra(Pearl Millet/Cumbu)
+Madhya Pradesh,Morena,Porsa,Bajra(Pearl Millet/Cumbu),Local,FAQ,01/01/2023,2000.0,2000.0,2000.0,28,01/01/2023PorsaBajra(Pearl Millet/Cumbu)
+Madhya Pradesh,Seoni,Barghat,Paddy(Dhan)(Common),Common,FAQ,01/01/2023,2043.0,2047.0,2045.0,2,01/01/2023BarghatPaddy(Dhan)(Common)
+Madhya Pradesh,Shehdol,Shahdol,Paddy(Dhan)(Common),Other,FAQ,01/01/2023,2040.0,2040.0,2040.0,2,01/01/2023ShahdolPaddy(Dhan)(Common)
+Madhya Pradesh,Shajapur,Kalapipal,Onion,Other,FAQ,01/01/2023,170.0,1455.0,560.0,23,01/01/2023KalapipalOnion
+Madhya Pradesh,Shajapur,Shujalpur,Onion,Other,FAQ,01/01/2023,800.0,800.0,800.0,23,01/01/2023ShujalpurOnion
+Madhya Pradesh,Sagar,Deori,Onion,Onion,FAQ,01/01/2023,900.0,1350.0,1200.0,23,01/01/2023DeoriOnion
+Madhya Pradesh,Ujjain,Ujjain(F&V),Green Peas,Green Peas,FAQ,01/01/2023,620.0,1450.0,1018.0,50,01/01/2023Ujjain(F&V)Green Peas
+Madhya Pradesh,Mandsaur,Piplya,Garlic,Garlic,FAQ,01/01/2023,600.0,600.0,600.0,25,01/01/2023PiplyaGarlic
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Garlic,Desi,FAQ,01/01/2023,2000.0,2100.0,2050.0,25,01/01/2023Chhindwara(F&V)Garlic
+Madhya Pradesh,Khandwa,Harsood,Bengal Gram(Gram)(Whole),Desi (Whole),FAQ,01/01/2023,3799.0,4381.0,4150.0,6,01/01/2023HarsoodBengal Gram(Gram)(Whole)
+Madhya Pradesh,Indore,Sanwer,Onion,Other,FAQ,01/01/2023,1000.0,1500.0,1300.0,23,01/01/2023SanwerOnion
+Madhya Pradesh,Jhabua,Petlawad,Onion,Hybrid,FAQ,01/01/2023,1000.0,1200.0,1118.0,23,01/01/2023PetlawadOnion
+Madhya Pradesh,Jhabua,Thandla,Onion,Other,FAQ,01/01/2023,600.0,1000.0,800.0,23,01/01/2023ThandlaOnion
+Madhya Pradesh,Dewas,Dewas(F&V),Onion,Other,FAQ,01/01/2023,300.0,1100.0,600.0,23,01/01/2023Dewas(F&V)Onion
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Potato,Desi,FAQ,01/01/2023,1000.0,1200.0,1050.0,24,01/01/2023Chhindwara(F&V)Potato
+Madhya Pradesh,Morena,Morena(F&V),Potato,Potato,FAQ,01/01/2023,250.0,250.0,250.0,24,01/01/2023Morena(F&V)Potato
+Madhya Pradesh,Indore,Mhow,Capsicum,Capsicum,FAQ,01/01/2023,3700.0,3700.0,3700.0,164,01/01/2023MhowCapsicum
+Madhya Pradesh,Betul,Betul,Soyabean,Yellow,FAQ,01/01/2023,5150.0,5394.0,5300.0,13,01/01/2023BetulSoyabean
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Cabbage,Cabbage,FAQ,01/01/2023,200.0,400.0,300.0,154,01/01/2023Chhindwara(F&V)Cabbage
+Madhya Pradesh,Badwani,Badwani,Cucumbar(Kheera),Cucumbar,FAQ,01/01/2023,1000.0,1000.0,1000.0,159,01/01/2023BadwaniCucumbar(Kheera)
+Madhya Pradesh,Shajapur,Maksi,Soyabean,Other,FAQ,01/01/2023,4000.0,5420.0,4800.0,13,01/01/2023MaksiSoyabean
+Madhya Pradesh,Ujjain,Mahidpur,Soyabean,Yellow,FAQ,01/01/2023,5000.0,5000.0,5000.0,13,01/01/2023MahidpurSoyabean
+Madhya Pradesh,Khargone,Bhikangaon,Soyabean,Other,FAQ,01/01/2023,5186.0,6321.0,5400.0,13,01/01/2023BhikangaonSoyabean
+Madhya Pradesh,Dhar,Rajgarh,Soyabean,Yellow,FAQ,01/01/2023,5150.0,5310.0,5200.0,13,01/01/2023RajgarhSoyabean
+Madhya Pradesh,Dewas,Sonkatch,Soyabean,Yellow,FAQ,01/01/2023,4800.0,5665.0,5391.0,13,01/01/2023SonkatchSoyabean
+Madhya Pradesh,Ratlam,Ratlam,Soyabean,Yellow,FAQ,01/01/2023,4200.0,6000.0,5300.0,13,01/01/2023RatlamSoyabean
+Madhya Pradesh,Dhar,Kukshi,Raddish,Other,FAQ,01/01/2023,700.0,1300.0,1000.0,161,01/01/2023KukshiRaddish
+Madhya Pradesh,Dhar,Rajgarh,Cotton,DCH-32(Unginned),FAQ,01/01/2023,6000.0,7500.0,6500.0,15,01/01/2023RajgarhCotton
+Madhya Pradesh,Khandwa,Khandwa(F&V),Coriander(Leaves),Coriander,FAQ,01/01/2023,1000.0,2000.0,1500.0,43,01/01/2023Khandwa(F&V)Coriander(Leaves)
+Madhya Pradesh,Narsinghpur,Tendukheda,Gur(Jaggery),Other,FAQ,01/01/2023,1675.0,2700.0,2700.0,74,01/01/2023TendukhedaGur(Jaggery)
+Madhya Pradesh,Bhopal,Bhopal(F&V),Chikoos(Sapota),Other,Medium,01/01/2023,1000.0,2000.0,1500.0,71,01/01/2023Bhopal(F&V)Chikoos(Sapota)
+Madhya Pradesh,Jhabua,Petlawad,Tomato,Hybrid,FAQ,01/01/2023,500.0,1000.0,914.0,78,01/01/2023PetlawadTomato
+Madhya Pradesh,Khargone,Khargone,Bottle gourd,Bottle Gourd,FAQ,01/01/2023,500.0,800.0,600.0,82,01/01/2023KhargoneBottle gourd
+Madhya Pradesh,Sagar,Sagar(F&V),Bottle gourd,Bottle Gourd,FAQ,01/01/2023,600.0,800.0,700.0,82,01/01/2023Sagar(F&V)Bottle gourd
+Madhya Pradesh,Ujjain,Ujjain(F&V),Bottle gourd,Bottle Gourd,FAQ,01/01/2023,590.0,1240.0,854.0,82,01/01/2023Ujjain(F&V)Bottle gourd
+Madhya Pradesh,Khandwa,Khandwa(F&V),Bottle gourd,Bottle Gourd,FAQ,01/01/2023,350.0,900.0,650.0,82,01/01/2023Khandwa(F&V)Bottle gourd
+Madhya Pradesh,Dhar,Kukshi,Bottle gourd,Bottle Gourd,FAQ,01/01/2023,300.0,700.0,500.0,82,01/01/2023KukshiBottle gourd
+Madhya Pradesh,Jhabua,Thandla,Brinjal,Brinjal,FAQ,01/01/2023,500.0,600.0,550.0,35,01/01/2023ThandlaBrinjal
+Madhya Pradesh,Khandwa,Khandwa(F&V),Brinjal,Round,FAQ,01/01/2023,600.0,1500.0,1100.0,35,01/01/2023Khandwa(F&V)Brinjal
+Madhya Pradesh,Rajgarh,Sarangpur,Brinjal,Arkasheela Mattigulla,FAQ,01/01/2023,500.0,1200.0,800.0,35,01/01/2023SarangpurBrinjal
+Madhya Pradesh,Hoshangabad,Pipariya,Brinjal,Arkasheela Mattigulla,FAQ,01/01/2023,500.0,1500.0,1000.0,35,01/01/2023PipariyaBrinjal
+Madhya Pradesh,Bhopal,Bhopal(F&V),Amla(Nelli Kai),Other,FAQ,01/01/2023,1000.0,3000.0,2000.0,355,01/01/2023Bhopal(F&V)Amla(Nelli Kai)
+Madhya Pradesh,Dewas,Haatpipliya,Brinjal,Brinjal,FAQ,01/01/2023,1000.0,1200.0,1100.0,35,01/01/2023HaatpipliyaBrinjal
+Madhya Pradesh,Badwani,Sendhwa,Cauliflower,Cauliflower,FAQ,01/01/2023,1200.0,1600.0,1400.0,34,01/01/2023SendhwaCauliflower
+Madhya Pradesh,Ujjain,Ujjain(F&V),Spinach,Spinach,FAQ,01/01/2023,420.0,1075.0,684.0,342,01/01/2023Ujjain(F&V)Spinach
+Madhya Pradesh,Ujjain,Ujjain(F&V),Bitter gourd,Bitter Gourd,FAQ,01/01/2023,580.0,1260.0,837.0,81,01/01/2023Ujjain(F&V)Bitter gourd
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Cowpea(Veg),Cowpea (Veg),FAQ,01/01/2023,800.0,1000.0,900.0,89,01/01/2023Chhindwara(F&V)Cowpea(Veg)
+Madhya Pradesh,Balaghat,Varaseoni,Paddy(Dhan)(Common),Paddy fine,FAQ,01/01/2023,2325.0,2475.0,2400.0,2,01/01/2023VaraseoniPaddy(Dhan)(Common)
+Madhya Pradesh,Balaghat,Varaseoni,Paddy(Dhan)(Common),Paddy Medium,FAQ,01/01/2023,1690.0,1915.0,1805.0,2,01/01/2023VaraseoniPaddy(Dhan)(Common)
+Madhya Pradesh,Bhind,Bhind,Bajra(Pearl Millet/Cumbu),Hybrid,FAQ,01/01/2023,2000.0,2000.0,2000.0,28,01/01/2023BhindBajra(Pearl Millet/Cumbu)
+Madhya Pradesh,Bhind,Mehgaon,Bajra(Pearl Millet/Cumbu),Other,FAQ,01/01/2023,1800.0,1850.0,1820.0,28,01/01/2023MehgaonBajra(Pearl Millet/Cumbu)
+Madhya Pradesh,Jhabua,Jhabua,Cotton,Other,FAQ,01/01/2023,6550.0,6600.0,6575.0,15,01/01/2023JhabuaCotton
+Madhya Pradesh,Dhar,Kukshi,Cotton,H4,FAQ,01/01/2023,5250.0,8000.0,7400.0,15,01/01/2023KukshiCotton
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Ginger(Dry),Big/Thick,FAQ,01/01/2023,2000.0,2000.0,2000.0,27,01/01/2023Chhindwara(F&V)Ginger(Dry)
+Madhya Pradesh,Mandla,Mandla,Paddy(Dhan)(Common),5001,FAQ,01/01/2023,1610.0,1610.0,1610.0,2,01/01/2023MandlaPaddy(Dhan)(Common)
+Madhya Pradesh,Ratlam,Sailana,Cotton,DCH-32(Unginned),FAQ,01/01/2023,6200.0,7100.0,6700.0,15,01/01/2023SailanaCotton
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Beetroot,Beetroot,FAQ,01/01/2023,300.0,500.0,400.0,157,01/01/2023Chhindwara(F&V)Beetroot
+Madhya Pradesh,Indore,Sanwer,Potato,Other,FAQ,01/01/2023,850.0,950.0,900.0,24,01/01/2023SanwerPotato
+Madhya Pradesh,Hoshangabad,Pipariya,Onion,Onion,FAQ,01/01/2023,700.0,1700.0,1300.0,23,01/01/2023PipariyaOnion
+Madhya Pradesh,Hoshangabad,Pipariya,Potato,(Red Nanital),FAQ,01/01/2023,600.0,1600.0,1200.0,24,01/01/2023PipariyaPotato
+Madhya Pradesh,Hoshangabad,Pipariya,Garlic,Average,FAQ,01/01/2023,600.0,1700.0,1200.0,25,01/01/2023PipariyaGarlic
+Madhya Pradesh,Jhabua,Petlawad,Garlic,Average,FAQ,01/01/2023,1800.0,1800.0,1800.0,25,01/01/2023PetlawadGarlic
+Madhya Pradesh,Jhabua,Thandla,Garlic,Average,FAQ,01/01/2023,800.0,1000.0,900.0,25,01/01/2023ThandlaGarlic
+Madhya Pradesh,Khargone,Badwaha,Garlic,Other,FAQ,01/01/2023,1800.0,2100.0,2000.0,25,01/01/2023BadwahaGarlic
+Madhya Pradesh,Bhopal,Bhopal(F&V),Garlic,Other,FAQ,01/01/2023,400.0,2000.0,1100.0,25,01/01/2023Bhopal(F&V)Garlic
+Madhya Pradesh,Singroli,Singroli,Potato,Other,FAQ,01/01/2023,1200.0,1200.0,1200.0,24,01/01/2023SingroliPotato
+Madhya Pradesh,Jhabua,Thandla,Guava,Guava,Large,01/01/2023,1000.0,1200.0,1100.0,185,01/01/2023ThandlaGuava
+Madhya Pradesh,Dewas,Dewas(F&V),Cabbage,Other,FAQ,01/01/2023,200.0,500.0,300.0,154,01/01/2023Dewas(F&V)Cabbage
+Madhya Pradesh,Jhabua,Petlawad,Cabbage,Cabbage,FAQ,01/01/2023,500.0,500.0,500.0,154,01/01/2023PetlawadCabbage
+Madhya Pradesh,Khargone,Badwaha,Cabbage,Cabbage,FAQ,01/01/2023,1200.0,1400.0,1300.0,154,01/01/2023BadwahaCabbage
+Madhya Pradesh,Badwani,Sendhwa,Ginger(Green),Green Ginger,FAQ,01/01/2023,2500.0,3000.0,2800.0,103,01/01/2023SendhwaGinger(Green)
+Madhya Pradesh,Jhabua,Thandla,Ginger(Green),Green Ginger,FAQ,01/01/2023,1900.0,2200.0,2100.0,103,01/01/2023ThandlaGinger(Green)
+Madhya Pradesh,Bhopal,Bhopal(F&V),Sponge gourd,Other,FAQ,01/01/2023,1500.0,2800.0,2000.0,311,01/01/2023Bhopal(F&V)Sponge gourd
+Madhya Pradesh,Jhabua,Thandla,Cauliflower,Cauliflower,FAQ,01/01/2023,800.0,1400.0,1000.0,34,01/01/2023ThandlaCauliflower
+Madhya Pradesh,Khargone,Khargone,Sponge gourd,Other,FAQ,01/01/2023,1000.0,2500.0,1200.0,311,01/01/2023KhargoneSponge gourd
+Madhya Pradesh,Ujjain,Ujjain(F&V),Sponge gourd,Sponge gourd,FAQ,01/01/2023,605.0,1500.0,1052.0,311,01/01/2023Ujjain(F&V)Sponge gourd
+Madhya Pradesh,Sagar,Sagar(F&V),Spinach,Other,FAQ,01/01/2023,300.0,500.0,400.0,342,01/01/2023Sagar(F&V)Spinach
+Madhya Pradesh,Khargone,Badwaha,Cauliflower,African Sarson,FAQ,01/01/2023,1300.0,1500.0,1400.0,34,01/01/2023BadwahaCauliflower
+Madhya Pradesh,Badwani,Badwani,Brinjal,Brinjal,FAQ,01/01/2023,1150.0,1150.0,1150.0,35,01/01/2023BadwaniBrinjal
+Madhya Pradesh,Indore,Mhow,Kabuli Chana(Chickpeas-White),Other,FAQ,01/01/2023,12000.0,12640.0,12361.0,362,01/01/2023MhowKabuli Chana(Chickpeas-White)
+Madhya Pradesh,Shivpuri,Khatora,Wheat,Other,FAQ,01/01/2023,2015.0,2015.0,2015.0,1,01/01/2023KhatoraWheat
+Madhya Pradesh,Harda,Sirali,Wheat,Mill Quality,FAQ,01/01/2023,2000.0,2000.0,2000.0,1,01/01/2023SiraliWheat
+Madhya Pradesh,Mandsaur,Shamgarh,Wheat,Other,FAQ,01/01/2023,2015.0,2400.0,2150.0,1,01/01/2023ShamgarhWheat
+Madhya Pradesh,Mandla,Mandla,Sunhemp,Other,FAQ,01/01/2023,1600.0,1600.0,1600.0,139,01/01/2023MandlaSunhemp
+Madhya Pradesh,Ratlam,A lot,Wheat,Medium,FAQ,01/01/2023,2626.0,2660.0,2630.0,1,01/01/2023A lotWheat
+Madhya Pradesh,Dewas,Loharda,Wheat,Lokwan,FAQ,01/01/2023,2711.0,2711.0,2711.0,1,01/01/2023LohardaWheat
+Madhya Pradesh,Umariya,Umariya,Wheat,Other,FAQ,01/01/2023,2400.0,2550.0,2500.0,1,01/01/2023UmariyaWheat
+Madhya Pradesh,Anupur,Kotma,Corriander seed,Other,FAQ,01/01/2023,9000.0,9000.0,9000.0,108,01/01/2023KotmaCorriander seed
+Madhya Pradesh,Khargone,Segaon,Castor Seed,Other,FAQ,01/01/2023,6700.0,6800.0,6790.0,123,01/01/2023SegaonCastor Seed
+Madhya Pradesh,Ratlam,Jaora,Soyabean,Other,FAQ,01/01/2023,5300.0,5300.0,5300.0,13,01/01/2023JaoraSoyabean
+Madhya Pradesh,Bhopal,Bhopal(F&V),Apple,Other,Medium,01/01/2023,2000.0,5000.0,3000.0,17,01/01/2023Bhopal(F&V)Apple
+Madhya Pradesh,Sagar,Sagar(F&V),Brinjal,Brinjal,FAQ,01/01/2023,600.0,700.0,650.0,35,01/01/2023Sagar(F&V)Brinjal
+Madhya Pradesh,Dhar,Dhar(F&V),Cauliflower,Other,FAQ,01/01/2023,1600.0,1680.0,1650.0,34,01/01/2023Dhar(F&V)Cauliflower
+Madhya Pradesh,Harda,Timarni,Cauliflower,Cauliflower,FAQ,01/01/2023,600.0,1000.0,800.0,34,01/01/2023TimarniCauliflower
+Madhya Pradesh,Ujjain,Unhel,Soyabean,Soyabeen,FAQ,01/01/2023,5555.0,5555.0,5555.0,13,01/01/2023UnhelSoyabean
+Madhya Pradesh,Dindori,Shahpura,Kodo Millet(Varagu),Other,FAQ,01/01/2023,2200.0,2400.0,2300.0,117,01/01/2023ShahpuraKodo Millet(Varagu)
+Madhya Pradesh,Burhanpur,Burhanpur,Arhar (Tur/Red Gram)(Whole),Other,FAQ,01/01/2023,6000.0,6000.0,6000.0,49,01/01/2023BurhanpurArhar (Tur/Red Gram)(Whole)
+Madhya Pradesh,Anupur,Anuppur,Linseed,Other,FAQ,01/01/2023,5600.0,5600.0,5600.0,67,01/01/2023AnuppurLinseed
+Madhya Pradesh,Bhopal,Bhopal(F&V),Carrot,Other,FAQ,01/01/2023,600.0,1000.0,800.0,153,01/01/2023Bhopal(F&V)Carrot
+Madhya Pradesh,Ratlam,Jaora,Methi Seeds,Medium,FAQ,01/01/2023,4800.0,4800.0,4800.0,47,01/01/2023JaoraMethi Seeds
+Madhya Pradesh,Alirajpur,Alirajpur,Cotton,Desi,FAQ,01/01/2023,6500.0,7000.0,7000.0,15,01/01/2023AlirajpurCotton
+Madhya Pradesh,Jhabua,Thandla,Peas Wet,Other,FAQ,01/01/2023,1500.0,2100.0,1800.0,174,01/01/2023ThandlaPeas Wet
+Madhya Pradesh,Singroli,Singroli,Peas Wet,Other,FAQ,01/01/2023,2000.0,2000.0,2000.0,174,01/01/2023SingroliPeas Wet
+Madhya Pradesh,Badwani,Sendhwa,Peas Wet,Other,FAQ,01/01/2023,1800.0,2600.0,2400.0,174,01/01/2023SendhwaPeas Wet
+Madhya Pradesh,Chhatarpur,Bakswaha,Maize,Deshi Red,FAQ,01/01/2023,1900.0,2100.0,2000.0,4,01/01/2023BakswahaMaize
+Madhya Pradesh,Singroli,Singroli,Maize,Other,FAQ,01/01/2023,1900.0,1900.0,1900.0,4,01/01/2023SingroliMaize
+Madhya Pradesh,Bhopal,Berasia,Bengal Gram(Gram)(Whole),Desi (Whole),FAQ,01/01/2023,4280.0,4500.0,4300.0,6,01/01/2023BerasiaBengal Gram(Gram)(Whole)
+Madhya Pradesh,Mandla,Bichhiya,Field Pea,Field Pea,FAQ,01/01/2023,3300.0,3300.0,3300.0,64,01/01/2023BichhiyaField Pea
+Madhya Pradesh,Morena,Morena(F&V),Field Pea,Field Pea,FAQ,01/01/2023,1500.0,1500.0,1500.0,64,01/01/2023Morena(F&V)Field Pea
+Madhya Pradesh,Hoshangabad,Pipariya,Coriander(Leaves),Coriander,FAQ,01/01/2023,800.0,1500.0,1200.0,43,01/01/2023PipariyaCoriander(Leaves)
+Madhya Pradesh,Dhar,Kukshi,Coriander(Leaves),Coriander,FAQ,01/01/2023,1400.0,2400.0,1800.0,43,01/01/2023KukshiCoriander(Leaves)
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Cucumbar(Kheera),Cucumbar,FAQ,01/01/2023,500.0,500.0,500.0,159,01/01/2023Chhindwara(F&V)Cucumbar(Kheera)
+Madhya Pradesh,Sagar,Sagar(F&V),Green Chilli,Other,FAQ,01/01/2023,1600.0,2400.0,2000.0,87,01/01/2023Sagar(F&V)Green Chilli
+Madhya Pradesh,Gwalior,Lashkar(F&V),Papaya,Other,Medium,01/01/2023,600.0,700.0,650.0,72,01/01/2023Lashkar(F&V)Papaya
+Madhya Pradesh,Rajgarh,Sarangpur,Tomato,Tomato,FAQ,01/01/2023,700.0,1200.0,900.0,78,01/01/2023SarangpurTomato
+Madhya Pradesh,Sagar,Deori,Tomato,Tomato,FAQ,01/01/2023,300.0,500.0,400.0,78,01/01/2023DeoriTomato
+Madhya Pradesh,Bhopal,Bhopal(F&V),Tomato,Other,FAQ,01/01/2023,200.0,600.0,400.0,78,01/01/2023Bhopal(F&V)Tomato
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Tomato,Deshi,FAQ,01/01/2023,300.0,500.0,400.0,78,01/01/2023Chhindwara(F&V)Tomato
+Madhya Pradesh,Harda,Timarni,Tomato,Tomato,FAQ,01/01/2023,300.0,500.0,400.0,78,01/01/2023TimarniTomato
+Madhya Pradesh,Jhabua,Thandla,Tomato,Deshi,FAQ,01/01/2023,600.0,1000.0,800.0,78,01/01/2023ThandlaTomato
+Madhya Pradesh,Singroli,Singroli,Tomato,Tomato,FAQ,01/01/2023,1200.0,1200.0,1200.0,78,01/01/2023SingroliTomato
+Madhya Pradesh,Dhar,Dhar(F&V),Tomato,Other,FAQ,01/01/2023,1760.0,1770.0,1765.0,78,01/01/2023Dhar(F&V)Tomato
+Madhya Pradesh,Rajgarh,Sarangpur,Pumpkin,Other,FAQ,01/01/2023,400.0,1000.0,700.0,84,01/01/2023SarangpurPumpkin
+Madhya Pradesh,Ashoknagar,Ashoknagar(F&V),Green Chilli,Other,FAQ,01/01/2023,1500.0,1500.0,1500.0,87,01/01/2023Ashoknagar(F&V)Green Chilli
+Madhya Pradesh,Jhabua,Petlawad,Bhindi(Ladies Finger),Bhindi,FAQ,01/01/2023,500.0,1000.0,849.0,85,01/01/2023PetlawadBhindi(Ladies Finger)
+Madhya Pradesh,Dewas,Haatpipliya,Bhindi(Ladies Finger),Bhindi,FAQ,01/01/2023,2000.0,2000.0,2000.0,85,01/01/2023HaatpipliyaBhindi(Ladies Finger)
+Madhya Pradesh,Umariya,Umariya,Kodo Millet(Varagu),Other,FAQ,01/01/2023,2400.0,2550.0,2500.0,117,01/01/2023UmariyaKodo Millet(Varagu)
+Madhya Pradesh,Dhar,Badnawar,Soyabean,Yellow,FAQ,01/01/2023,5200.0,5550.0,5550.0,13,01/01/2023BadnawarSoyabean
+Madhya Pradesh,Tikamgarh,Niwadi,Groundnut,Local,FAQ,01/01/2023,5850.0,6245.0,6047.0,10,01/01/2023NiwadiGroundnut
+Madhya Pradesh,Dindori,Shahpura,Foxtail Millet(Navane),Navane Hybrid,FAQ,01/01/2023,4000.0,4200.0,4100.0,121,01/01/2023ShahpuraFoxtail Millet(Navane)
+Madhya Pradesh,Bhopal,Berasia,Soyabean,Yellow,FAQ,01/01/2023,3500.0,5660.0,5170.0,13,01/01/2023BerasiaSoyabean
+Madhya Pradesh,Alirajpur,Jobat,Cotton,Other,FAQ,01/01/2023,7400.0,7800.0,7600.0,15,01/01/2023JobatCotton
+Madhya Pradesh,Shajapur,Nalkehda,Soyabean,Other,FAQ,01/01/2023,3290.0,5629.0,5345.0,13,01/01/2023NalkehdaSoyabean
+Madhya Pradesh,Indore,Mhow,Cucumbar(Kheera),Cucumbar,FAQ,01/01/2023,1200.0,2000.0,1300.0,159,01/01/2023MhowCucumbar(Kheera)
+Madhya Pradesh,Harda,Timarni,Cucumbar(Kheera),Cucumbar,FAQ,01/01/2023,1500.0,1500.0,1500.0,159,01/01/2023TimarniCucumbar(Kheera)
+Madhya Pradesh,Khargone,Khargone,Cucumbar(Kheera),Cucumbar,FAQ,01/01/2023,500.0,800.0,600.0,159,01/01/2023KhargoneCucumbar(Kheera)
+Madhya Pradesh,Ujjain,Ujjain(F&V),Cabbage,Cabbage,FAQ,01/01/2023,800.0,1590.0,1138.0,154,01/01/2023Ujjain(F&V)Cabbage
+Madhya Pradesh,Dewas,Haatpipliya,Cabbage,Cabbage,FAQ,01/01/2023,1000.0,1200.0,1100.0,154,01/01/2023HaatpipliyaCabbage
+Madhya Pradesh,Badwani,Badwani,Cabbage,Cabbage,FAQ,01/01/2023,1000.0,1000.0,1000.0,154,01/01/2023BadwaniCabbage
+Madhya Pradesh,Harda,Timarni,Cabbage,Cabbage,FAQ,01/01/2023,300.0,700.0,500.0,154,01/01/2023TimarniCabbage
+Madhya Pradesh,Hoshangabad,Pipariya,Cabbage,Cabbage,FAQ,01/01/2023,400.0,1200.0,800.0,154,01/01/2023PipariyaCabbage
+Madhya Pradesh,Jhabua,Thandla,Cotton,DCH-32  (Ginned),FAQ,01/01/2023,6600.0,7100.0,6900.0,15,01/01/2023ThandlaCotton
+Madhya Pradesh,Badwani,Khetia,Cotton,H4,FAQ,01/01/2023,7800.0,8300.0,8100.0,15,01/01/2023KhetiaCotton
+Madhya Pradesh,Bhopal,Bhopal(F&V),Potato,Other,FAQ,01/01/2023,400.0,1000.0,700.0,24,01/01/2023Bhopal(F&V)Potato
+Madhya Pradesh,Shajapur,Kalapipal,Garlic,Other,FAQ,01/01/2023,425.0,4690.0,1280.0,25,01/01/2023KalapipalGarlic
+Madhya Pradesh,Mandsaur,Daloda,Garlic,Average,FAQ,01/01/2023,1500.0,5500.0,2500.0,25,01/01/2023DalodaGarlic
+Madhya Pradesh,Jhabua,Petlawad,Potato,Potato,FAQ,01/01/2023,1000.0,1200.0,1082.0,24,01/01/2023PetlawadPotato
+Madhya Pradesh,Jhabua,Thandla,Potato,Other,FAQ,01/01/2023,1100.0,1500.0,1300.0,24,01/01/2023ThandlaPotato
+Madhya Pradesh,Dewas,Dewas(F&V),Potato,Other,FAQ,01/01/2023,300.0,1400.0,900.0,24,01/01/2023Dewas(F&V)Potato
+Madhya Pradesh,Dewas,Haatpipliya,Potato,Potato,FAQ,01/01/2023,1000.0,1600.0,1300.0,24,01/01/2023HaatpipliyaPotato
+Madhya Pradesh,Khargone,Badwaha,Potato,Other,FAQ,01/01/2023,980.0,1550.0,1000.0,24,01/01/2023BadwahaPotato
+Madhya Pradesh,Khargone,Khargone,Potato,(Red Nanital),FAQ,01/01/2023,800.0,2500.0,1500.0,24,01/01/2023KhargonePotato
+Madhya Pradesh,Neemuch,Neemuch,Garlic,Desi,FAQ,01/01/2023,621.0,7020.0,2400.0,25,01/01/2023NeemuchGarlic
+Madhya Pradesh,Ratlam,A lot,Garlic,Desi,FAQ,01/01/2023,259.0,4400.0,1311.0,25,01/01/2023A lotGarlic
+Madhya Pradesh,Khargone,Bhikangaon,Cotton,H4,FAQ,01/01/2023,6970.0,8460.0,8030.0,15,01/01/2023BhikangaonCotton
+Madhya Pradesh,Khandwa,Khandwa(F&V),Ginger(Dry),Other,FAQ,01/01/2023,800.0,2500.0,1500.0,27,01/01/2023Khandwa(F&V)Ginger(Dry)
+Madhya Pradesh,Shivpuri,Pichhour,Bajra(Pearl Millet/Cumbu),Other,FAQ,01/01/2023,0.0,0.0,2350.0,28,01/01/2023PichhourBajra(Pearl Millet/Cumbu)
+Madhya Pradesh,Sagar,Deori,Potato,Other,FAQ,01/01/2023,1900.0,2140.0,2050.0,24,01/01/2023DeoriPotato
+Madhya Pradesh,Alirajpur,Alirajpur(F&V),Onion,Onion,FAQ,01/01/2023,1500.0,1900.0,1600.0,23,01/01/2023Alirajpur(F&V)Onion
+Madhya Pradesh,Bhopal,Bhopal(F&V),Onion,Other,FAQ,01/01/2023,200.0,1200.0,500.0,23,01/01/2023Bhopal(F&V)Onion
+Madhya Pradesh,Indore,Mhow,Onion,1st Sort,FAQ,01/01/2023,600.0,1400.0,1000.0,23,01/01/2023MhowOnion
+Madhya Pradesh,Shajapur,Nalkehda,Wheat,Other,FAQ,01/01/2023,2475.0,2540.0,2506.0,1,01/01/2023NalkehdaWheat
+Madhya Pradesh,Mandsaur,Shamgarh(F&V),Onion,Other,FAQ,01/01/2023,550.0,1120.0,1020.0,23,01/01/2023Shamgarh(F&V)Onion
+Madhya Pradesh,Dhar,Manawar,Onion,Other,FAQ,01/01/2023,862.0,1062.0,962.0,23,01/01/2023ManawarOnion
+Madhya Pradesh,Jhabua,Petlawad,Sponge gourd,Other,FAQ,01/01/2023,1000.0,1500.0,1184.0,311,01/01/2023PetlawadSponge gourd
+Madhya Pradesh,Rajgarh,Sarangpur,Sponge gourd,Sponge gourd,FAQ,01/01/2023,500.0,1000.0,700.0,311,01/01/2023SarangpurSponge gourd
+Madhya Pradesh,Jhabua,Petlawad,Spinach,Other,FAQ,01/01/2023,800.0,800.0,800.0,342,01/01/2023PetlawadSpinach
+Madhya Pradesh,Khandwa,Khandwa(F&V),Spinach,Other,FAQ,01/01/2023,600.0,1000.0,700.0,342,01/01/2023Khandwa(F&V)Spinach
+Madhya Pradesh,Khandwa,Khandwa(F&V),Colacasia,Other,FAQ,01/01/2023,300.0,1100.0,800.0,318,01/01/2023Khandwa(F&V)Colacasia
+Madhya Pradesh,Indore,Sanwer,Spinach,Other,FAQ,01/01/2023,550.0,850.0,650.0,342,01/01/2023SanwerSpinach
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Spinach,Spinach,FAQ,01/01/2023,500.0,700.0,600.0,342,01/01/2023Chhindwara(F&V)Spinach
+Madhya Pradesh,Balaghat,Balaghat,Paddy(Dhan)(Common),Common,FAQ,01/01/2023,1510.0,1550.0,1550.0,2,01/01/2023BalaghatPaddy(Dhan)(Common)
+Madhya Pradesh,Indore,Mhow,Sponge gourd,Other,FAQ,01/01/2023,800.0,2100.0,1500.0,311,01/01/2023MhowSponge gourd
+Madhya Pradesh,Raisen,Obedullaganj,Paddy(Dhan)(Common),Other,FAQ,01/01/2023,3500.0,4150.0,3850.0,2,01/01/2023ObedullaganjPaddy(Dhan)(Common)
+Madhya Pradesh,Dewas,Haatpipliya,Garlic,Garlic,FAQ,01/01/2023,1200.0,1800.0,1500.0,25,01/01/2023HaatpipliyaGarlic
+Madhya Pradesh,Harda,Timarni,Potato,Potato,FAQ,01/01/2023,1000.0,1000.0,1000.0,24,01/01/2023TimarniPotato
+Madhya Pradesh,Anupur,Anuppur,Maize,Other,FAQ,01/01/2023,1500.0,1500.0,1500.0,4,01/01/2023AnuppurMaize
+Madhya Pradesh,Badwani,Anjad,Maize,Yellow,FAQ,01/01/2023,1850.0,2140.0,2140.0,4,01/01/2023AnjadMaize
+Madhya Pradesh,Khargone,Khargone,Field Pea,Field Pea,FAQ,01/01/2023,800.0,2000.0,1200.0,64,01/01/2023KhargoneField Pea
+Madhya Pradesh,Ujjain,Ujjain(F&V),Methi(Leaves),Methi,FAQ,01/01/2023,400.0,900.0,657.0,46,01/01/2023Ujjain(F&V)Methi(Leaves)
+Madhya Pradesh,Mandla,Mandla,Gur(Jaggery),Achhu,FAQ,01/01/2023,2400.0,2650.0,2500.0,74,01/01/2023MandlaGur(Jaggery)
+Madhya Pradesh,Khargone,Bhikangaon,Arhar (Tur/Red Gram)(Whole),Other,FAQ,01/01/2023,5866.0,5866.0,5866.0,49,01/01/2023BhikangaonArhar (Tur/Red Gram)(Whole)
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Bottle gourd,Bottle Gourd,FAQ,01/01/2023,500.0,700.0,600.0,82,01/01/2023Chhindwara(F&V)Bottle gourd
+Madhya Pradesh,Indore,Mhow,Bitter gourd,Bitter Gourd,FAQ,01/01/2023,2400.0,3600.0,2600.0,81,01/01/2023MhowBitter gourd
+Madhya Pradesh,Indore,Mhow,Green Peas,Green Peas,FAQ,01/01/2023,200.0,350.0,260.0,50,01/01/2023MhowGreen Peas
+Madhya Pradesh,Jabalpur,Jabalpur(F&V),Green Peas,Green Peas,FAQ,01/01/2023,1100.0,1500.0,1300.0,50,01/01/2023Jabalpur(F&V)Green Peas
+Madhya Pradesh,Seoni,Chhpara,Maize,Other,FAQ,01/01/2023,2050.0,2100.0,2050.0,4,01/01/2023ChhparaMaize
+Madhya Pradesh,Jhabua,Thandla,Bottle gourd,Bottle Gourd,FAQ,01/01/2023,600.0,1000.0,800.0,82,01/01/2023ThandlaBottle gourd
+Madhya Pradesh,Khargone,Badwaha,Bottle gourd,Bottle Gourd,FAQ,01/01/2023,900.0,1200.0,1000.0,82,01/01/2023BadwahaBottle gourd
+Madhya Pradesh,Damoh,Damoh,Bengal Gram(Gram)(Whole),Kanta,FAQ,01/01/2023,4200.0,4220.0,4220.0,6,01/01/2023DamohBengal Gram(Gram)(Whole)
+Madhya Pradesh,Raisen,Udaipura,Paddy(Dhan)(Basmati),1121,FAQ,01/01/2023,4900.0,5100.0,4950.0,414,01/01/2023UdaipuraPaddy(Dhan)(Basmati)
+Madhya Pradesh,Gwalior,Dabra,Paddy(Dhan)(Basmati),Basmati 1509,FAQ,01/01/2023,3950.0,3950.0,3950.0,414,01/01/2023DabraPaddy(Dhan)(Basmati)
+Madhya Pradesh,Ujjain,Ujjain(F&V),Brinjal,Brinjal,FAQ,01/01/2023,620.0,1575.0,1312.0,35,01/01/2023Ujjain(F&V)Brinjal
+Madhya Pradesh,Alirajpur,Alirajpur,Bengal Gram(Gram)(Whole),Other,FAQ,01/01/2023,3400.0,4000.0,3400.0,6,01/01/2023AlirajpurBengal Gram(Gram)(Whole)
+Madhya Pradesh,Harda,Timarni,Brinjal,Brinjal,FAQ,01/01/2023,500.0,500.0,500.0,35,01/01/2023TimarniBrinjal
+Madhya Pradesh,Khargone,Badwaha,Tomato,Deshi,FAQ,01/01/2023,400.0,800.0,500.0,78,01/01/2023BadwahaTomato
+Madhya Pradesh,Ujjain,Ujjain(F&V),Tomato,Hybrid,FAQ,01/01/2023,600.0,1510.0,1037.0,78,01/01/2023Ujjain(F&V)Tomato
+Madhya Pradesh,Shivpuri,Badarwas,Bengal Gram(Gram)(Whole),Desi (Whole),FAQ,01/01/2023,4430.0,4430.0,4430.0,6,01/01/2023BadarwasBengal Gram(Gram)(Whole)
+Madhya Pradesh,Dewas,Dewas(F&V),Tomato,Other,FAQ,01/01/2023,300.0,900.0,500.0,78,01/01/2023Dewas(F&V)Tomato
+Madhya Pradesh,Ujjain,Ujjain(F&V),Green Chilli,Green Chilly,FAQ,01/01/2023,1980.0,3000.0,2428.0,87,01/01/2023Ujjain(F&V)Green Chilli
+Madhya Pradesh,Badwani,Sendhwa,Tomato,Tomato,FAQ,01/01/2023,600.0,1200.0,1000.0,78,01/01/2023SendhwaTomato
+Madhya Pradesh,Hoshangabad,Pipariya,Tomato,Deshi,FAQ,01/01/2023,400.0,1400.0,900.0,78,01/01/2023PipariyaTomato
+Madhya Pradesh,Indore,Mhow,Tomato,Deshi,FAQ,01/01/2023,800.0,1500.0,1300.0,78,01/01/2023MhowTomato
+Madhya Pradesh,Morena,Morena(F&V),Tomato,Tomato,FAQ,01/01/2023,500.0,500.0,500.0,78,01/01/2023Morena(F&V)Tomato
+Madhya Pradesh,Badwani,Badwani,Green Chilli,Green Chilly,FAQ,01/01/2023,1425.0,1425.0,1425.0,87,01/01/2023BadwaniGreen Chilli
+Madhya Pradesh,Badwani,Sendhwa,Green Chilli,Green Chilly,FAQ,01/01/2023,1500.0,2400.0,2000.0,87,01/01/2023SendhwaGreen Chilli
+Madhya Pradesh,Dewas,Dewas(F&V),Green Chilli,Other,FAQ,01/01/2023,400.0,900.0,600.0,87,01/01/2023Dewas(F&V)Green Chilli
+Madhya Pradesh,Dhar,Manawar,Green Chilli,Green Chilly,FAQ,01/01/2023,1900.0,2100.0,2000.0,87,01/01/2023ManawarGreen Chilli
+Madhya Pradesh,Harda,Timarni,Green Chilli,Green Chilly,FAQ,01/01/2023,2000.0,3000.0,2500.0,87,01/01/2023TimarniGreen Chilli
+Madhya Pradesh,Indore,Mhow,Green Chilli,Green Chilly,FAQ,01/01/2023,1600.0,2500.0,2300.0,87,01/01/2023MhowGreen Chilli
+Madhya Pradesh,Bhopal,Bhopal(F&V),Bhindi(Ladies Finger),Other,FAQ,01/01/2023,1000.0,1800.0,1400.0,85,01/01/2023Bhopal(F&V)Bhindi(Ladies Finger)
+Madhya Pradesh,Chhindwara,Chhindwara(F&V),Bhindi(Ladies Finger),Bhindi,FAQ,01/01/2023,1300.0,1500.0,1400.0,85,01/01/2023Chhindwara(F&V)Bhindi(Ladies Finger)
+Madhya Pradesh,Badwani,Badwani,Pumpkin,Pumpkin,FAQ,01/01/2023,1000.0,1000.0,1000.0,84,01/01/2023BadwaniPumpkin
+Madhya Pradesh,Dewas,Haatpipliya,Cauliflower,Cauliflower,FAQ,01/01/2023,800.0,1200.0,1000.0,34,01/01/2023HaatpipliyaCauliflower
+Madhya Pradesh,Bhopal,Bhopal(F&V),Cauliflower,Other,FAQ,01/01/2023,400.0,800.0,600.0,34,01/01/2023Bhopal(F&V)Cauliflower
+Madhya Pradesh,Hoshangabad,Pipariya,Cauliflower,African Sarson,FAQ,01/01/2023,400.0,1400.0,900.0,34,01/01/2023PipariyaCauliflower
+Madhya Pradesh,Khandwa,Khandwa(F&V),Cauliflower,African Sarson,FAQ,01/01/2023,500.0,1500.0,1000.0,34,01/01/2023Khandwa(F&V)Cauliflower
+Madhya Pradesh,Dhar,Dhar(F&V),Banana,Other,Medium,01/01/2023,1560.0,1700.0,1659.0,19,01/01/2023Dhar(F&V)Banana
+Madhya Pradesh,Dewas,Dewas(F&V),Peas Wet,Other,FAQ,01/01/2023,900.0,2400.0,1000.0,174,01/01/2023Dewas(F&V)Peas Wet
+Madhya Pradesh,Jhabua,Thandla,Banana,Banana - Ripe,Large,01/01/2023,1200.0,1600.0,1400.0,19,01/01/2023ThandlaBanana
+Madhya Pradesh,Khargone,Bhikangaon,Wheat,Lokwan,FAQ,01/01/2023,2501.0,2682.0,2673.0,1,01/01/2023BhikangaonWheat
+Madhya Pradesh,Guna,Binaganj,Wheat,Other,FAQ,01/01/2023,2450.0,2450.0,2450.0,1,01/01/2023BinaganjWheat
+Madhya Pradesh,Sagar,Jaisinagar,Wheat,Mill Quality,FAQ,01/01/2023,2490.0,2530.0,2500.0,1,01/01/2023JaisinagarWheat
+Madhya Pradesh,Shajapur,Kalapipal,Wheat,Mill Quality,FAQ,01/01/2023,1780.0,2100.0,1840.0,1,01/01/2023KalapipalWheat
+Madhya Pradesh,Rewa,Chaakghat,Wheat,147 Average,FAQ,01/01/2023,2565.0,2590.0,2580.0,1,01/01/2023ChaakghatWheat
+Madhya Pradesh,Ratlam,Jaora,Wheat,Lok -1 (Nilami Rate),FAQ,01/01/2023,2500.0,2500.0,2500.0,1,01/01/2023JaoraWheat
+Madhya Pradesh,Badwani,Balwadi,Wheat,Lokwan,FAQ,01/01/2023,2200.0,2300.0,2250.0,1,01/01/2023BalwadiWheat
+Madhya Pradesh,Gwalior,Dabra,Mustard,Other,FAQ,02/01/2023,5950.0,6132.0,6132.0,12,02/01/2023DabraMustard
+Madhya Pradesh,Dhar,Manawar,Soyabean,Other,FAQ,02/01/2023,5100.0,5405.0,5300.0,13,02/01/2023ManawarSoyabean
+Madhya Pradesh,Dhar,Dhamnod,Carrot,Carrot,FAQ,02/01/2023,900.0,1100.0,1000.0,153,02/01/2023DhamnodCarrot
+Madhya Pradesh,Indore,Indore(F&V),Carrot,Carrot,FAQ,02/01/2023,600.0,1200.0,800.0,153,02/01/2023Indore(F&V)Carrot
+Madhya Pradesh,Mandsaur,Mandsaur(F&V),Carrot,Carrot,FAQ,02/01/2023,800.0,1300.0,1100.0,153,02/01/2023Mandsaur(F&V)Carrot
+Madhya Pradesh,Khandwa,Harsood,Soyabean,Yellow,FAQ,02/01/2023,4399.0,5594.0,5429.0,13,02/01/2023HarsoodSoyabean
+Madhya Pradesh,Damoh,Damoh,Soyabean,Yellow,FAQ,02/01/2023,3990.0,5325.0,5190.0,13,02/01/2023DamohSoyabean
+Madhya Pradesh,Dewas,Haatpipliya,Soyabean,Yellow,FAQ,02/01/2023,5000.0,5680.0,5340.0,13,02/01/2023HaatpipliyaSoyabean
+Madhya Pradesh,Dewas,Loharda,Soyabean,Other,FAQ,02/01/2023,5250.0,5415.0,5300.0,13,02/01/2023LohardaSoyabean
+Madhya Pradesh,Dindori,Gorakhpur,Soyabean,Yellow,FAQ,02/01/2023,5045.0,5100.0,5098.0,13,02/01/2023GorakhpurSoyabean
+Madhya Pradesh,Guna,Binaganj,Soyabean,Other,FAQ,02/01/2023,4500.0,5560.0,5250.0,13,02/01/2023BinaganjSoyabean
+Madhya Pradesh,Harda,Harda,Soyabean,Yellow,FAQ,02/01/2023,3300.0,5600.0,5380.0,13,02/01/2023HardaSoyabean
+Madhya Pradesh,Shajapur,Agar,Soyabean,Other,FAQ,02/01/2023,2101.0,5741.0,5500.0,13,02/01/2023AgarSoyabean
+Madhya Pradesh,Shivpuri,Barad,Soyabean,Soyabeen,FAQ,02/01/2023,4545.0,5600.0,5300.0,13,02/01/2023BaradSoyabean
+Madhya Pradesh,Shajapur,Kalapipal,Soyabean,Yellow,FAQ,02/01/2023,2550.0,5716.0,5440.0,13,02/01/2023KalapipalSoyabean
+Madhya Pradesh,Shajapur,Nalkehda,Soyabean,Other,FAQ,02/01/2023,3302.0,5661.0,5380.0,13,02/01/2023NalkehdaSoyabean
+Madhya Pradesh,Shajapur,Shujalpur,Soyabean,Other,FAQ,02/01/2023,5000.0,5690.0,5550.0,13,02/01/2023ShujalpurSoyabean
+Madhya Pradesh,Shajapur,Susner,Soyabean,Yellow,FAQ,02/01/2023,3280.0,5739.0,5600.0,13,02/01/2023SusnerSoyabean
+Madhya Pradesh,Rajgarh,Kurawar,Soyabean,Yellow,FAQ,02/01/2023,3471.0,5725.0,5500.0,13,02/01/2023KurawarSoyabean
+Madhya Pradesh,Ratlam,Ratlam,Soyabean,Yellow,FAQ,02/01/2023,4300.0,6400.0,5330.0,13,02/01/2023RatlamSoyabean
+Madhya Pradesh,Sagar,Khurai,Soyabean,Other,FAQ,02/01/2023,4925.0,5506.0,5300.0,13,02/01/2023KhuraiSoyabean
+Madhya Pradesh,Sehore,Ashta,Soyabean,Yellow,FAQ,02/01/2023,2102.0,7410.0,5650.0,13,02/01/2023AshtaSoyabean
+Madhya Pradesh,Neemuch,Neemuch,Soyabean,Yellow,FAQ,02/01/2023,3750.0,5851.0,5560.0,13,02/01/2023NeemuchSoyabean
+Madhya Pradesh,Khargone,Khargone,Cabbage,Cabbage,FAQ,02/01/2023,800.0,1500.0,1200.0,154,02/01/2023KhargoneCabbage
+Madhya Pradesh,Rajgarh,Biaora,Cabbage,Cabbage,FAQ,02/01/2023,700.0,1000.0,800.0,154,02/01/2023BiaoraCabbage
+Madhya Pradesh,Hoshangabad,Pipariya,Cabbage,Cabbage,FAQ,02/01/2023,350.0,1200.0,700.0,154,02/01/2023PipariyaCabbage
+Madhya Pradesh,Ratlam,Sailana,Cotton,DCH-32(Unginned),FAQ,02/01/2023,5100.0,7950.0,6900.0,15,02/01/2023SailanaCotton
+Madhya Pradesh,Dhar,Rajgarh,Cotton,DCH-32(Unginned),FAQ,02/01/2023,7250.0,7300.0,7280.0,15,02/01/2023RajgarhCotton
+Madhya Pradesh,Khargone,Karhi,Cotton,Other,FAQ,02/01/2023,6390.0,8510.0,8210.0,15,02/01/2023KarhiCotton
+Madhya Pradesh,Badwani,Khetia,Cotton,H4,FAQ,02/01/2023,7700.0,8400.0,8000.0,15,02/01/2023KhetiaCotton
+Madhya Pradesh,Badwani,Sendhwa,Cotton,H4,FAQ,02/01/2023,7000.0,7800.0,7400.0,15,02/01/2023SendhwaCotton
+Madhya Pradesh,Indore,Indore(F&V),Cucumbar(Kheera),Cucumbar,FAQ,02/01/2023,1000.0,2000.0,1600.0,159,02/01/2023Indore(F&V)Cucumbar(Kheera)
+Madhya Pradesh,Harda,Timarni,Raddish,Raddish,FAQ,02/01/2023,400.0,500.0,450.0,161,02/01/2023TimarniRaddish
+Madhya Pradesh,Indore,Mhow,Capsicum,Capsicum,FAQ,02/01/2023,3700.0,3700.0,3700.0,164,02/01/2023MhowCapsicum
+Madhya Pradesh,Satna,Nagod,Mustard,Other,FAQ,02/01/2023,5600.0,5600.0,5600.0,12,02/01/2023NagodMustard
+Madhya Pradesh,Satna,Satna,Mustard,Other,FAQ,02/01/2023,5499.0,5980.0,5565.0,12,02/01/2023SatnaMustard
+Madhya Pradesh,Sehore,Ashta,Mustard,Other,FAQ,02/01/2023,5800.0,5800.0,5800.0,12,02/01/2023AshtaMustard
+Madhya Pradesh,Sheopur,Sheopurkalan,Mustard,Mustard,FAQ,02/01/2023,5965.0,6105.0,6040.0,12,02/01/2023SheopurkalanMustard
+Madhya Pradesh,Vidisha,Ganjbasoda,Mustard,Mustard,FAQ,02/01/2023,3830.0,6300.0,5700.0,12,02/01/2023GanjbasodaMustard
+Madhya Pradesh,Ratlam,Jaora,Mustard,Other,FAQ,02/01/2023,4600.0,5950.0,5200.0,12,02/01/2023JaoraMustard
+Madhya Pradesh,Ujjain,Badnagar,Soyabean,Yellow,FAQ,02/01/2023,4284.0,8001.0,5574.0,13,02/01/2023BadnagarSoyabean
+Madhya Pradesh,Ujjain,Khachrod,Soyabean,Yellow,FAQ,02/01/2023,4450.0,5730.0,5450.0,13,02/01/2023KhachrodSoyabean
